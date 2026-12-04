@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Confirmed — MusicBlast 2027</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="MusicBlast Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>MUSIC<span class="brand-accent">BLAST</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="index.html">Back to Festival</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="confirm-main">
+    <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+    <div class="container confirm-container">
+      <section id="confirmation-card" class="glass-card confirm-card" hidden>
+        <div class="confirm-badge" aria-hidden="true">&#10003;</div>
+        <p class="section-tag">REGISTRATION CONFIRMED</p>
+        <h1>You're Going to <span class="gradient-text">MusicBlast 2027!</span></h1>
+        <p class="confirm-lead">
+          Your festival pass reservation is locked in. Save or print your pass reference below for gate check-in.
+        </p>
+
+        <div class="ticket-pass">
+          <div class="ticket-header">
+            <div>
+              <span class="ticket-event">MUSICBLAST 2027</span>
+              <span class="ticket-dates">AUG 14–16, 2027 &bull; SUNSET VALLEY ARENA</span>
+            </div>
+            <div class="ticket-ref-box">
+              <span class="ref-label">Booking ID</span>
+              <strong id="conf-ref">MB27-0000</strong>
+            </div>
+          </div>
+
+          <dl class="ticket-details">
+            <div>
+              <dt>Attendee</dt>
+              <dd id="conf-name">—</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd id="conf-email">—</dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd id="conf-phone">—</dd>
+            </div>
+            <div>
+              <dt>Pass Tier</dt>
+              <dd id="conf-tier">—</dd>
+            </div>
+            <div>
+              <dt>Quantity</dt>
+              <dd id="conf-qty">—</dd>
+            </div>
+            <div>
+              <dt>Total Reserved</dt>
+              <dd id="conf-total">—</dd>
+            </div>
+            <div>
+              <dt>Preferred Vibe</dt>
+              <dd id="conf-genre">—</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd class="status-pill">Confirmed</dd>
+            </div>
+          </dl>
+
+          <div class="ticket-barcode" aria-hidden="true">
+            <div class="barcode-bars"></div>
+            <span id="conf-barcode-text">MB27-PASS-VERIFIED</span>
+          </div>
+        </div>
+
+        <div class="confirm-actions">
+          <button type="button" id="print-pass-btn" class="btn btn-primary">Print / Save Pass</button>
+          <a href="index.html" class="btn btn-outline">Return to Home</a>
+        </div>
+      </section>
+
+      <section id="no-registration" class="glass-card confirm-card" hidden>
+        <p class="section-tag">NO ACTIVE REGISTRATION</p>
+        <h1>Ready to Join MusicBlast 2027?</h1>
+        <p class="confirm-lead">
+          We couldn't find a recent registration in this session. Please complete the registration form on the main page to receive your pass.
+        </p>
+        <div class="confirm-actions">
+          <a href="index.html#register" class="btn btn-primary">Go to Registration Form</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>MUSICBLAST 2027</strong> &bull; Aug 14–16, 2027 &bull; Sunset Valley Arena</p>
+      <p class="footer-note">Prototype Music Festival Website</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
